@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: zulfifazhar/light-postgres:latest
+    container_name: light-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres_root
+    ports:
+      - "5442:5432"
